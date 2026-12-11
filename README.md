@@ -46,3 +46,37 @@ If either link stops working, open an issue on this repository and the source wi
 ```bash
 shasum -a 256 -c SHA256SUMS
 ```
+
+## ffmpeg-9.1-windows
+
+FFmpeg 9.1 for Windows, with `ffmpeg.exe` and `ffprobe.exe` in each zip. The x64 file is the "release essentials"
+build by Gyan Doshi ([gyan.dev](https://www.gyan.dev/ffmpeg/builds/)); the arm64 file is a GPL build of the 9.1
+release branch by BtbN ([FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds)).
+
+| File in the release | Upstream file | SHA-256 |
+| --- | --- | --- |
+| `ffmpeg-9.1-windows-x64.zip` | `https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip` | `b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd` |
+| `ffmpeg-9.1-windows-arm64.zip` | `https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-12-10-15-30/ffmpeg-n9.1-34-g0cad0744d7-winarm64-gpl-9.1.zip` | `ad7d65411293e03e4396d0fde51eb4f0d9b77d892bedb06a86c8a6d41a261e30` |
+
+Only the file names differ from upstream; the bytes are the same. The checksums are the ones GitHub reports for the
+upstream files, and the arm64 one is also in that upstream release's `checksums.sha256`. They are repeated in
+[`ffmpeg-9.1-windows/SHA256SUMS`](ffmpeg-9.1-windows/SHA256SUMS).
+
+### Licence
+
+Both builds are configured with `--enable-gpl --enable-version3`, so they are licensed under the
+**GNU General Public License, version 3 or later** ([`COPYING.GPLv3`](COPYING.GPLv3)); each zip carries the licence
+text. They include x264, libass and other libraries, each under its own licence. The x64 zip's own `README.txt`
+lists the bundled libraries and their versions.
+
+### Source code
+
+- x64: FFmpeg 9.1, the commit the build names in its `README.txt`:
+  <https://github.com/FFmpeg/FFmpeg/commit/74e4393595cf2b5857f0da925c4e0dd74ea306e5>, also
+  <https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz>. The libraries and their versions are in that `README.txt`.
+- arm64: FFmpeg on the `release/9.1` branch at
+  <https://github.com/FFmpeg/FFmpeg/commit/0cad0744d7b8346c4100412f72cf338f814862d9>. The scripts that download and build FFmpeg and every bundled
+  library are <https://github.com/BtbN/FFmpeg-Builds> at the tag `autobuild-2026-12-10-15-30`.
+
+If a link stops working, open an issue on this repository and the source will be provided.
+
