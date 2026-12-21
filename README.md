@@ -80,3 +80,39 @@ lists the bundled libraries and their versions.
 
 If a link stops working, open an issue on this repository and the source will be provided.
 
+
+## libreoffice-26.8.3.1
+
+LibreOffice 26.8.3.1 installers from The Document Foundation: the macOS disk images for Apple Silicon (aarch64) and
+Intel (x86-64), and the Windows x64 installer. The app inside each macOS disk image is signed and notarised by its
+maker (Developer ID Application: The Document Foundation, 7P5S3ZLCN7).
+
+| File in the release | Upstream file | SHA-256 |
+| --- | --- | --- |
+| `LibreOffice_26.8.3.1_MacOS_aarch64.dmg` | `https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/mac/aarch64/LibreOffice_26.8.3.1_MacOS_aarch64.dmg` (as first published, see below) | `de943203795e5057785f65515063e2db5eb60b0bb6d8e2534fec59e5cc5fb988` |
+| `LibreOffice_26.8.3.1_MacOS_x86-64.dmg` | `https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/mac/x86_64/LibreOffice_26.8.3.1_MacOS_x86-64.dmg` | `b9d0061af6f447c2aa3a866a11a77d66e56fe1b7cbd7020442ade7a92a3a6f6b` |
+| `LibreOffice_26.8.3.1_Win_x86-64.msi` | `https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/win/x86_64/LibreOffice_26.8.3.1_Win_x86-64.msi` | `0e6918c273eabbdbbd800ee0dacbbf130a14c13c2e4cec861b06dd59e015bf94` |
+
+The file names and the bytes are the upstream ones. The checksums are repeated in
+[`libreoffice-26.8.3.1/SHA256SUMS`](libreoffice-26.8.3.1/SHA256SUMS).
+
+The Intel disk image and the Windows installer are the files the upstream archive serves, fetched on 21 December
+2026; their checksums are the ones the archive publishes next to each file (`.sha256`).
+
+The Apple Silicon disk image is the one the archive served when 26.8.3.1 was first published (signed on
+10 November 2026). On 28 November 2026 the archive replaced both macOS disk images with re-signed ones, so the file it
+serves today under the same name has a different checksum (`66524a2350123ab7dfd48c76be86f3e8e371fb2e2acb606cd0e734e9aa455454`).
+The earlier file is kept here because our builds were pinned to it. That replacement is the reason these installers
+are kept in this repository at all.
+
+### Licence
+
+LibreOffice is licensed under the **Mozilla Public License, version 2.0** (<https://www.mozilla.org/MPL/2.0/>), and
+includes components under other open-source licences. Each installer carries the full licence texts, and they are
+listed at <https://www.libreoffice.org/about-us/licenses/>.
+
+### Source code
+
+- LibreOffice 26.8.3.1: <https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/src/>
+
+If the link stops working, open an issue on this repository and the source will be provided.
